@@ -29,7 +29,7 @@ export function createProfileCard(profile) {
         <div>
           <p class="spotlight-label">Staff Spotlight</p>
           ${
-            profile.team
+            profile.team && profile.team !== "Uncategorized"
               ? `<p class="spotlight-team">${escapeHtml(profile.team)}</p>`
               : ""
           }
@@ -76,9 +76,10 @@ export function createProfileCard(profile) {
 function createPortrait(profile) {
   const photoUrl = safeHttpsUrl(profile.photoUrl);
   if (!photoUrl) return "";
+  const cropClass = profile.id === "holly-nardini" ? " portrait-container--holly" : "";
 
   return `
-    <div class="portrait-container">
+    <div class="portrait-container${cropClass}">
       <img
         class="portrait"
         src="${photoUrl}"

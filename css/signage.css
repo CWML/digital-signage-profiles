@@ -180,6 +180,17 @@ h1 {
   transform: translate(20%, -50%);
 }
 
+.portrait-container--holly {
+  width: 324px;
+  overflow: hidden;
+}
+
+.portrait-container--holly .portrait {
+  object-fit: cover;
+  transform: scale(1.5);
+  transform-origin: 50% 58%;
+}
+
 .portrait {
   display: block;
   width: 100%;

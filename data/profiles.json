@@ -41,7 +41,7 @@
     "bio": "Alyssa Grimshaw is a Biomedical Research and Methodology Librarian. She earned a post-master's certificate as an interprofessional informationist at Simmons University School of Library and Information Sciences. As an information expert, she collaborates on evidence synthesis and meta-research projects. Her research interests include reproducibility, reporting, and housing impacts on public health. Alyssa provides in-­depth reference, information, research and consultation services for clinical professionals and users in the health sciences community, including literature searches in support of systematic reviews, research, grants, clinical practice, animal use, teaching, and publishing.",
     "publicationsOverview": {
       "publications": 106,
-      "citations": 3931,
+      "citations": 3944,
       "yaleCoAuthors": 140
     },
     "medicalResearchInterests": [
@@ -159,7 +159,7 @@
     "bio": "I am a Clinical Librarian at the Cushing/Whitney Medical Library dedicated to serving the research needs of the Medical Campus. I am a point of contact for all things library, including support for literature searching and citation management software programs such as EndNote. Please contact me with your questions.",
     "publicationsOverview": {
       "publications": 105,
-      "citations": 2468
+      "citations": 2472
     },
     "sourceUpdatedDate": "2026-09-28T00:00:00.0000000Z"
   },
@@ -469,5 +469,83 @@
       "email": "laura.miller@yale.edu"
     },
     "sourceUpdatedDate": "2026-10-02T00:00:00.0000000Z"
+  },
+  {
+    "id": "c-bailey",
+    "name": "Christine Bailey",
+    "title": "Senior Administrative Assistant, Medical Library",
+    "team": "Uncategorized",
+    "pronouns": "she/her/hers",
+    "photoUrl": "https://ysm-res.cloudinary.com/image/upload/c_limit,f_auto,h_630,q_auto,w_1200/v1/yms/prod/5c5ebe63-cb72-4882-9ce7-a56804a3419a",
+    "profileUrl": "https://medicine.yale.edu/profile/c-bailey/",
+    "contact": {
+      "email": "c.bailey@yale.edu",
+      "phone": "+12037855352",
+      "location": "Administrative Office"
+    },
+    "bio": "As a Senior Administrative Assistant, Christine provides a high level of administrative and program support to the Cushing/Whitney Medical Library. Coordinates day-to-day initiatives, plans and facilitates special events and programs. Handles or refers a wide range of questions about library services and facilities in person, by telephone, and via email. Prior to joining the Cushing/Whitney Medical Library team Christine worked as an Operations Coordinator at Yale Center for Outcomes Research and Evaluation providing special project support, processing payroll, tracking deliverables, and was a contributing member on committees related to work/life balance, diversity and inclusion, hybrid remote work plans, and community outreach. In her free time Christine is a competitive figure skater. She also enjoys volunteering with various social service organizations.",
+    "sourceUpdatedDate": "2026-11-24T00:00:00.0000000Z",
+    "interestsLabel": "Contact Christine About",
+    "medicalResearchInterests": [
+      "Places to Study and Collaborate",
+      "Room Reservations: Cushing Center Conference Room, Historical Library, Classrooms",
+      "Medical Library Associates",
+      "Medical Library Special Events",
+      "Directional Inquiries",
+      "General Library Questions"
+    ]
+  },
+  {
+    "id": "elena-augusewicz",
+    "name": "Elena Augusewicz",
+    "title": "Operations Manager",
+    "team": "Uncategorized",
+    "pronouns": "she/her/hers",
+    "photoUrl": "https://ysm-res.cloudinary.com/image/upload/c_limit,f_auto,h_630,q_auto,w_1200/v1/yms/prod/c7029d81-ba62-4beb-817f-60e21783abb0",
+    "profileUrl": "https://medicine.yale.edu/profile/elena-augusewicz/",
+    "contact": {
+      "email": "elena.augusewicz@yale.edu",
+      "location": "Cushing/Whitney Medical Library"
+    },
+    "sourceUpdatedDate": "2026-11-23T00:00:00.0000000Z"
+  },
+  {
+    "id": "elizabeth-jenkins",
+    "name": "Elizabeth Jenkins, MA, MSLIS",
+    "title": "Program Director for Collections Strategy & Scholarly Communication",
+    "team": "Uncategorized",
+    "pronouns": "she/her/hers",
+    "photoUrl": "https://ysm-res.cloudinary.com/image/upload/c_limit,f_auto,h_630,q_auto,w_1200/v1/yms/prod/7b866aeb-c722-4dfd-8132-7acda67f884a",
+    "profileUrl": "https://medicine.yale.edu/profile/elizabeth-jenkins/",
+    "contact": {
+      "email": "elizabeth.jenkins@yale.edu",
+      "phone": "+12037372960",
+      "location": "Cushing/Whitney Medical Library"
+    },
+    "sourceUpdatedDate": "2026-09-04T00:00:00.0000000Z"
+  },
+  {
+    "id": "holly-nardini",
+    "name": "Holly Grossetta Nardini, AHIP",
+    "title": "Director, Cushing/Whitney Medical Library",
+    "team": "Uncategorized",
+    "photoUrl": "https://ysm-res.cloudinary.com/image/upload/c_limit,f_auto,h_630,q_auto,w_1200/v1/yms/prod/bd4c4587-927d-4cc4-b7c2-9522f57fac72",
+    "profileUrl": "https://medicine.yale.edu/profile/holly-nardini/",
+    "contact": {
+      "email": "holly.nardini@yale.edu",
+      "location": "Cushing/Whitney Medical Library"
+    },
+    "bio": "As Director, Holly sets the strategic vision for all library departments across research, patient care, education, collections, access, and technology services, and the Medical Historical Library. She oversees the facility, budget, collections, and library staff, connecting the Yale health sciences community with the information, data, evidence, and services they need. She sees the library as a collaborative, inclusive place where people come together to learn, work, and advance human health. Holly was an Associate Fellow at the National Library of Medicine and an NLM/AAHSL Leadership Fellow (2022–2023). She received the Estelle Brodman Award (2018) and Yale’s Linda Lorimer Award for Distinguished Service (2016). Holly has lived, worked, and traveled all over the world.",
+    "publicationsOverview": {
+      "publications": 24,
+      "citations": 924,
+      "yaleCoAuthors": 23
+    },
+    "sourceUpdatedDate": "2026-11-21T00:00:00.0000000Z",
+    "interestsLabel": "Professional Activities",
+    "medicalResearchInterests": [
+      "Thieme Library Advisory Board — Board Member (2024–Present)",
+      "Annals of Internal Medicine Publication Committee — Member (2019–2025)"
+    ]
   }
 ]

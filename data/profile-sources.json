@@ -128,5 +128,25 @@
     "id": "laura-miller",
     "team": "Medical Historical Library",
     "profileUrl": "https://medicine.yale.edu/profile/laura-miller/"
+  },
+  {
+    "id": "c-bailey",
+    "team": "Uncategorized",
+    "profileUrl": "https://medicine.yale.edu/profile/c-bailey/"
+  },
+  {
+    "id": "elena-augusewicz",
+    "team": "Uncategorized",
+    "profileUrl": "https://medicine.yale.edu/profile/elena-augusewicz/"
+  },
+  {
+    "id": "elizabeth-jenkins",
+    "team": "Uncategorized",
+    "profileUrl": "https://medicine.yale.edu/profile/elizabeth-jenkins/"
+  },
+  {
+    "id": "holly-nardini",
+    "team": "Uncategorized",
+    "profileUrl": "https://medicine.yale.edu/profile/holly-nardini/"
   }
 ]
