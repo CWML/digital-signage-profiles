@@ -24,8 +24,7 @@
       "Education, Medical, Undergraduate",
       "Systematic Review",
       "Systematic Reviews as Topic"
-    ],
-    "sourceUpdatedDate": "2026-09-08T00:00:00.0000000Z"
+    ]
   },
   {
     "id": "alyssa-grimshaw",
@@ -46,8 +45,7 @@
     },
     "medicalResearchInterests": [
       "Systematic Reviews as Topic"
-    ],
-    "sourceUpdatedDate": "2026-09-27T00:00:00.0000000Z"
+    ]
   },
   {
     "id": "caitlin-meyer",
@@ -70,8 +68,7 @@
       "Access to Information",
       "Information Literacy",
       "Libraries"
-    ],
-    "sourceUpdatedDate": "2023-10-09T00:00:00.0000000Z"
+    ]
   },
   {
     "id": "kate-nyhan",
@@ -90,8 +87,7 @@
     "publicationsOverview": {
       "publications": 39,
       "citations": 842
-    },
-    "sourceUpdatedDate": "2026-10-20T00:00:00.0000000Z"
+    }
   },
   {
     "id": "madison-jurgens",
@@ -104,8 +100,7 @@
       "email": "madison.jurgens@yale.edu",
       "location": "Cushing/Whitney Medical Library"
     },
-    "bio": "Madison supports Yale School of Medicine affiliates by providing research consultations, developing educational programs, and participating in collaborative projects. She specializes in evidence synthesis methodologies, such as systematic and scoping reviews and offers expert guidance throughout the research lifecycle, from research conceptualization to preparing manuscripts for publication. Madison holds a Master of Library and Information Science (MLIS) from San José State University and a BA in Anthropology from the University of California, Irvine. Prior to joining Yale, she served as an Informationist at Columbia University Irving Medical Center and as an Information Desk and Departmental Library Intern at the University of Pennsylvania.",
-    "sourceUpdatedDate": "2026-09-15T00:00:00.0000000Z"
+    "bio": "Madison supports Yale School of Medicine affiliates by providing research consultations, developing educational programs, and participating in collaborative projects. She specializes in evidence synthesis methodologies, such as systematic and scoping reviews and offers expert guidance throughout the research lifecycle, from research conceptualization to preparing manuscripts for publication. Madison holds a Master of Library and Information Science (MLIS) from San José State University and a BA in Anthropology from the University of California, Irvine. Prior to joining Yale, she served as an Informationist at Columbia University Irving Medical Center and as an Information Desk and Departmental Library Intern at the University of Pennsylvania."
   },
   {
     "id": "alexandria-brackett",
@@ -122,8 +117,7 @@
     "publicationsOverview": {
       "publications": 63,
       "citations": 1361
-    },
-    "sourceUpdatedDate": "2026-09-27T00:00:00.0000000Z"
+    }
   },
   {
     "id": "zsuzsanna-nemeth",
@@ -140,8 +134,7 @@
     "publicationsOverview": {
       "publications": 14,
       "citations": 310
-    },
-    "sourceUpdatedDate": "2026-10-09T00:00:00.0000000Z"
+    }
   },
   {
     "id": "melissa-funaro",
@@ -160,8 +153,7 @@
     "publicationsOverview": {
       "publications": 105,
       "citations": 2572
-    },
-    "sourceUpdatedDate": "2026-09-28T00:00:00.0000000Z"
+    }
   },
   {
     "id": "casey-phillips",
@@ -176,7 +168,6 @@
       "location": "Cushing/Whitney Medical Library"
     },
     "bio": "Casey Phillips, MLIS, AHIP, is a Clinical Research and Education Librarian for the Cushing/Whitney Medical Library at Yale University. She provides training, consultation, and literature searches in support of evidence synthesis reviews, patient care, clinical research, animal welfare, and grants. Casey is an active contributor to the health sciences library profession, having served in leadership and volunteer roles within chapters of the Medical Library Association, including her current service with the North Atlantic Health Sciences Libraries Chapter (NAHSL).",
-    "sourceUpdatedDate": "2026-10-16T00:00:00.0000000Z",
     "publicationsOverview": {
       "publications": 2,
       "citations": 3
@@ -211,8 +202,7 @@
       "Information Services",
       "Research",
       "Systematic Review"
-    ],
-    "sourceUpdatedDate": "2026-10-27T00:00:00.0000000Z"
+    ]
   },
   {
     "id": "justin-demayo",
@@ -231,8 +221,7 @@
     ],
     "medicalResearchInterests": [
       "Artificial Intelligence"
-    ],
-    "sourceUpdatedDate": "2026-11-19T00:00:00.0000000Z"
+    ]
   },
   {
     "id": "sofia-fertuzinhos",
@@ -255,8 +244,7 @@
       "publications": 11,
       "citations": 3738,
       "yaleCoAuthors": 30
-    },
-    "sourceUpdatedDate": "2026-10-15T00:00:00.0000000Z"
+    }
   },
   {
     "id": "rolando-milian",
@@ -283,8 +271,7 @@
       "Information Science",
       "Metabolomics",
       "Proteomics"
-    ],
-    "sourceUpdatedDate": "2026-12-15T00:00:00.0000000Z"
+    ]
   },
   {
     "id": "maximilian-wegener",
@@ -306,8 +293,7 @@
       "Artificial Intelligence",
       "Epidemiology",
       "Research"
-    ],
-    "sourceUpdatedDate": "2026-10-19T00:00:00.0000000Z"
+    ]
   },
   {
     "id": "william-sudhoff",
@@ -317,8 +303,7 @@
     "profileUrl": "https://medicine.yale.edu/profile/william-sudhoff/",
     "contact": {
       "email": "william.sudhoff@yale.edu"
-    },
-    "sourceUpdatedDate": "2026-10-13T00:00:00.0000000Z"
+    }
   },
   {
     "id": "marika-basagoitia",
@@ -331,8 +316,7 @@
       "email": "marika.basagoitia@yale.edu",
       "location": "Cushing/Whitney Medical Library"
     },
-    "bio": "Marika is responsible for developing, maintaining, and improving the library’s digital presence and user experience. She earned her Master of Science in Computer Science from the University of Colorado Boulder.",
-    "sourceUpdatedDate": "2026-10-27T00:00:00.0000000Z"
+    "bio": "Marika is responsible for developing, maintaining, and improving the library’s digital presence and user experience. She earned her Master of Science in Computer Science from the University of Colorado Boulder."
   },
   {
     "id": "megan-nance",
@@ -346,8 +330,7 @@
       "email": "megan.nance@yale.edu",
       "location": "Cushing/Whitney Medical Library"
     },
-    "bio": "Megan is the Head of Access and Delivery Services at Yale's Cushing/Whitney Medical Library. She collaborates with members of the Access and Delivery Services team to ensure students, faculty, and staff are able to access collection materials quickly and efficiently via VPN, Interlibrary Loan, Mail to Address, BorrowDirect, and more. Megan has a Masters of Information degree from Rutgers, The State University of New Jersey and a Bachelor's degree in Studio Art from Palm Beach Atlantic University.",
-    "sourceUpdatedDate": "2024-02-06T00:00:00.0000000Z"
+    "bio": "Megan is the Head of Access and Delivery Services at Yale's Cushing/Whitney Medical Library. She collaborates with members of the Access and Delivery Services team to ensure students, faculty, and staff are able to access collection materials quickly and efficiently via VPN, Interlibrary Loan, Mail to Address, BorrowDirect, and more. Megan has a Masters of Information degree from Rutgers, The State University of New Jersey and a Bachelor's degree in Studio Art from Palm Beach Atlantic University."
   },
   {
     "id": "jeffrey-t-brown",
@@ -359,8 +342,7 @@
     "contact": {
       "email": "jeffrey.t.brown@yale.edu",
       "location": "Cushing/Whitney Medical Library"
-    },
-    "sourceUpdatedDate": "2026-09-04T00:00:00.0000000Z"
+    }
   },
   {
     "id": "pamela-gibson",
@@ -372,8 +354,7 @@
     "contact": {
       "email": "pamela.gibson@yale.edu",
       "location": "Cushing/Whitney Medical Library"
-    },
-    "sourceUpdatedDate": "2023-07-28T00:00:00.0000000Z"
+    }
   },
   {
     "id": "cara-jordan",
@@ -385,8 +366,7 @@
     "contact": {
       "email": "cara.jordan@yale.edu",
       "location": "Cushing/Whitney Medical Library"
-    },
-    "sourceUpdatedDate": "2026-11-05T00:00:00.0000000Z"
+    }
   },
   {
     "id": "dorota-peglow",
@@ -398,8 +378,7 @@
     "contact": {
       "email": "dorota.peglow@yale.edu",
       "location": "Cushing/Whitney Medical Library"
-    },
-    "sourceUpdatedDate": "2023-07-28T00:00:00.0000000Z"
+    }
   },
   {
     "id": "l-sanders",
@@ -411,8 +390,7 @@
     "contact": {
       "email": "l.sanders@yale.edu",
       "location": "Cushing/Whitney Medical Library"
-    },
-    "sourceUpdatedDate": "2023-07-28T00:00:00.0000000Z"
+    }
   },
   {
     "id": "melissa-grafe",
@@ -427,7 +405,6 @@
       "location": "Cushing/Whitney Medical Library"
     },
     "bio": "Melissa Grafe is the Head of the Medical Historical Library at Yale School of Medicine and joined Yale University in 2011 as the John R. Bumstead Librarian for Medical History at the Harvey Cushing/John Hay Whitney Medical Library. She leads the Medical Historical Library team and manages the library's collections, including over 100,000 medical and scientific volumes from the 12th-21st centuries, as well as a growing digital collection. She also works with students and faculty on research and classes; develops grants and publications; oversees major digitization projects; curates and stages exhibitions; and manages gifts and donations, among other duties.Grafe received her Ph.D. in the History of Medicine from Johns Hopkins University and was a Council of Library and Information Resources (CLIR) postdoctoral fellow at Lehigh University Library followed by an appointment as the Humanities Librarian at Lehigh before coming to Yale. She is past president for the Medical Heritage Library (2018-2020) and Archivists and Librarians in the History of the Health Sciences (renamed Librarians, Archivists, and Museum Professionals in the History of the Health Sciences).",
-    "sourceUpdatedDate": "2023-07-20T00:00:00.0000000Z",
     "professionalOrganizations": [
       "Medical Heritage Library — Treasurer (2021–Present)",
       "Medical Heritage Library — President (2018–2020)",
@@ -443,8 +420,7 @@
     "profileUrl": "https://medicine.yale.edu/profile/katherine-isham/",
     "contact": {
       "location": "Cushing/Whitney Medical Library"
-    },
-    "sourceUpdatedDate": "2025-07-11T00:00:00.0000000Z"
+    }
   },
   {
     "id": "christopher-zollo",
@@ -456,8 +432,7 @@
     "contact": {
       "email": "christopher.zollo@yale.edu",
       "location": "Cushing/Whitney Medical Library"
-    },
-    "sourceUpdatedDate": "2026-11-12T00:00:00.0000000Z"
+    }
   },
   {
     "id": "laura-miller",
@@ -467,8 +442,7 @@
     "profileUrl": "https://medicine.yale.edu/profile/laura-miller/",
     "contact": {
       "email": "laura.miller@yale.edu"
-    },
-    "sourceUpdatedDate": "2026-10-02T00:00:00.0000000Z"
+    }
   },
   {
     "id": "c-bailey",
@@ -484,7 +458,6 @@
       "location": "Administrative Office"
     },
     "bio": "As a Senior Administrative Assistant, Christine provides a high level of administrative and program support to the Cushing/Whitney Medical Library. Coordinates day-to-day initiatives, plans and facilitates special events and programs. Handles or refers a wide range of questions about library services and facilities in person, by telephone, and via email. Prior to joining the Cushing/Whitney Medical Library team Christine worked as an Operations Coordinator at Yale Center for Outcomes Research and Evaluation providing special project support, processing payroll, tracking deliverables, and was a contributing member on committees related to work/life balance, diversity and inclusion, hybrid remote work plans, and community outreach. In her free time Christine is a competitive figure skater. She also enjoys volunteering with various social service organizations.",
-    "sourceUpdatedDate": "2026-11-24T00:00:00.0000000Z",
     "interestsLabel": "Contact Christine About",
     "medicalResearchInterests": [
       "Places to Study and Collaborate",
@@ -506,8 +479,7 @@
     "contact": {
       "email": "elena.augusewicz@yale.edu",
       "location": "Cushing/Whitney Medical Library"
-    },
-    "sourceUpdatedDate": "2026-11-23T00:00:00.0000000Z"
+    }
   },
   {
     "id": "elizabeth-jenkins",
@@ -522,8 +494,7 @@
       "phone": "+12037372960",
       "location": "Cushing/Whitney Medical Library"
     },
-    "bio": "Liz is the Program Director for Collections Strategy and Scholarly Communication at Yale's Cushing/Whitney Medical Library. She oversees collection development, including evaluating potential new library resources, negotiating licensing agreements, and managing library subscriptions. She also supports scholarly communication efforts, including evaluating new open access publishing opportunities and helping users take advantage of existing library-supported publishing agreements.",
-    "sourceUpdatedDate": "2026-12-11T00:00:00.0000000Z"
+    "bio": "Liz is the Program Director for Collections Strategy and Scholarly Communication at Yale's Cushing/Whitney Medical Library. She oversees collection development, including evaluating potential new library resources, negotiating licensing agreements, and managing library subscriptions. She also supports scholarly communication efforts, including evaluating new open access publishing opportunities and helping users take advantage of existing library-supported publishing agreements."
   },
   {
     "id": "holly-nardini",
@@ -542,7 +513,6 @@
       "citations": 931,
       "yaleCoAuthors": 23
     },
-    "sourceUpdatedDate": "2026-11-21T00:00:00.0000000Z",
     "interestsLabel": "Professional Activities",
     "medicalResearchInterests": [
       "Thieme Library Advisory Board — Board Member (2024–Present)",
